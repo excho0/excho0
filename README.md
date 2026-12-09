@@ -73,6 +73,14 @@ I don't really have a niche.
 
 <div align="center">
 
+## 🚀 a few things i've been building
+
+- **[ETrader](https://github.com/excho0/ETrader)** — a self-hosted Interactive Brokers bridge with MCP, Paper trading and risk controls.
+- **[EStudio](https://github.com/excho0/EStudio)** — a self-hosted toolkit for loopable video, audio-reactive visuals, captions and publishing.
+- **[HavenCore](https://github.com/excho0/haven-core)** — supplier and admin tools for WooCommerce.
+
+<br>
+
 ## 🧰 the arsenal
 
 ### 🐍 languages

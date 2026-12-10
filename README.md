@@ -73,11 +73,17 @@ I don't really have a niche.
 
 <div align="center">
 
-## 🚀 a few things i've been building
+## 🚀 projects currently causing the most open tabs
 
-- **[ETrader](https://github.com/excho0/ETrader)** — a self-hosted Interactive Brokers bridge with MCP, Paper trading and risk controls.
-- **[EStudio](https://github.com/excho0/EStudio)** — a self-hosted toolkit for loopable video, audio-reactive visuals, captions and publishing.
-- **[HavenCore](https://github.com/excho0/haven-core)** — supplier and admin tools for WooCommerce.
+|  | Project | The rabbit hole |
+|:--:|---|---|
+| ⚡ | **[ETrader](https://github.com/excho0/ETrader)** | A self-hosted bridge to Interactive Brokers: MCP, Paper trading, contract coverage and risk controls. |
+| 🎬 | **[EStudio](https://github.com/excho0/EStudio)** | A self-hosted studio for loopable video, audio-reactive visuals, captions, rendering and publishing. |
+| 🧰 | **[HavenCore](https://github.com/excho0/haven-core)** | Supplier and admin utilities for WooCommerce, with the occasional deep dive into store operations. |
+
+<br>
+
+`three projects. approximately forty-seven tabs. zero lessons learned.`
 
 <br>
 

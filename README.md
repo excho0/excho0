@@ -75,7 +75,7 @@ I don't really have a niche.
 
 ## 🚀 projects currently causing the most open tabs
 
-<br><br>
+<br>
 
 | Icon | Project | The rabbit hole |
 |:--:|:--|:--|

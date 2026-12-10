@@ -75,12 +75,12 @@ I don't really have a niche.
 
 ## 🚀 projects currently causing the most open tabs
 
-| Project | The rabbit hole |
-|:--|:--|
-| <a href="https://github.com/excho0/ETrader"><img src="assets/projects/etrader-mark.png" width="58" alt="ETrader icon" /></a> **[ETrader](https://github.com/excho0/ETrader)** | A self-hosted bridge to Interactive Brokers: MCP, Paper trading, contract coverage and risk controls. |
-| <a href="https://github.com/excho0/EStudio"><img src="assets/projects/estudio-icon.png" width="58" alt="EStudio icon" /></a> **[EStudio](https://github.com/excho0/EStudio)** | A self-hosted studio for loopable video, audio-reactive visuals, captions, rendering and publishing. |
-| <sub>icon in progress</sub> **[HavenCore](https://github.com/excho0/haven-core)** | Supplier and admin utilities for WooCommerce. Its README and project icon are next on the build list. |
-| <a href="https://github.com/sisyphus-network/Sisyphus"><img src="assets/projects/sisyphus-globe.png" width="58" alt="Sisyphus globe icon" /></a> **[Sisyphus](https://github.com/sisyphus-network/Sisyphus)** | A decentralized useful-compute network where AI orchestrates workloads across independent nodes. |
+| Icon | Project | The rabbit hole |
+|:--:|:--|:--|
+| <a href="https://github.com/sisyphus-network/Sisyphus"><img src="assets/projects/sisyphus-globe.png" width="58" alt="Sisyphus globe icon" /></a> | **[Sisyphus](https://github.com/sisyphus-network/Sisyphus)** | A decentralized useful-compute network where AI orchestrates workloads across independent nodes. |
+| <a href="https://github.com/excho0/ETrader"><img src="assets/projects/etrader-mark.png" width="58" alt="ETrader icon" /></a> | **[ETrader](https://github.com/excho0/ETrader)** | A self-hosted bridge to Interactive Brokers: MCP, Paper trading, contract coverage and risk controls. |
+| <a href="https://github.com/excho0/EStudio"><img src="assets/projects/estudio-icon.png" width="58" alt="EStudio icon" /></a> | **[EStudio](https://github.com/excho0/EStudio)** | A self-hosted studio for loopable video, audio-reactive visuals, captions, rendering and publishing. |
+| — | **[HavenCore](https://github.com/excho0/haven-core)** | Supplier and admin utilities for WooCommerce. Its README and project icon are next on the build list. |
 
 <br>
 

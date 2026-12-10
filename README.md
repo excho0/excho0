@@ -10,7 +10,7 @@
 
 </div>
 
-<br>
+<br><br><br><br>
 
 <div align="center">
 
@@ -81,10 +81,6 @@ I don't really have a niche.
 | <a href="https://github.com/excho0/ETrader"><img src="assets/projects/etrader-mark.png" width="58" alt="ETrader icon" /></a> | **[ETrader](https://github.com/excho0/ETrader)** | A self-hosted bridge to Interactive Brokers: MCP, Paper trading, contract coverage and risk controls. |
 | <a href="https://github.com/excho0/EStudio"><img src="assets/projects/estudio-icon.png" width="58" alt="EStudio icon" /></a> | **[EStudio](https://github.com/excho0/EStudio)** | A self-hosted studio for loopable video, audio-reactive visuals, captions, rendering and publishing. |
 | <a href="https://github.com/excho0/haven-core"><img src="assets/projects/havencore-icon.png" width="58" alt="HavenCore icon" /></a> | **[HavenCore](https://github.com/excho0/haven-core)** | Supplier and admin utilities for WooCommerce. |
-
-<br>
-
-`four projects. approximately forty-seven tabs. zero lessons learned.`
 
 <br>
 

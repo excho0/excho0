@@ -69,11 +69,13 @@ I don't really have a niche.
 
 </div>
 
-<br><br><br><br><br><br><br><br>
+<br>
 
 <div align="center">
 
 ## 🚀 projects currently causing the most open tabs
+
+<br><br>
 
 | Icon | Project | The rabbit hole |
 |:--:|:--|:--|

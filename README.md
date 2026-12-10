@@ -10,7 +10,7 @@
 
 </div>
 
-<br><br><br><br>
+<br>
 
 <div align="center">
 
@@ -69,7 +69,7 @@ I don't really have a niche.
 
 </div>
 
-<br>
+<br><br><br><br><br><br><br><br>
 
 <div align="center">
 

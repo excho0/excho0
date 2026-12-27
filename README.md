@@ -8,6 +8,10 @@
 
 <img src="https://komarev.com/ghpvc/?username=excho0&label=PEOPLE+WHO+FOUND+THIS+PLACE&color=7c3aed&style=for-the-badge" alt="Profile Views" />
 
+<!-- u8views:start -->
+<a href="https://u8views.com/github/excho0"><img src="https://u8views.com/api/v1/github/profiles/156542197/views/day-week-month-total-count.svg" alt="excho0 profile views"></a>
+<!-- u8views:end -->
+
 </div>
 
 <br>
